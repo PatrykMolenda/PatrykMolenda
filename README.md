@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner_github.png"  />
+  <img src="IMG_1191.png" />
 </div>
 <p align="center">
   <a href="https://www.linkedin.com/in/patryk-molenda" target="_blank">
@@ -20,7 +20,7 @@
 
 <h2 align="center"> <em>About  me </em></h2>
 
-<img src="animation.gif" width="250" align="right" style="margin-left: 20px;" />
+<img src="IMG_9020.jpg" width="250" align="right" style="margin-left: 20px;" />
 <br/>
 
 <p>
@@ -28,6 +28,8 @@ Hello there! I'm <em><b>Patryk Molenda</b></em>, an IT specialist and programmer
 </p>
 
 
+<br/>
+<br/>
 <br/>
 
 <p align="center">
@@ -61,8 +63,3 @@ Hello there! I'm <em><b>Patryk Molenda</b></em>, an IT specialist and programmer
     <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
     <img src="https://img.shields.io/badge/Claude API-000000?style=for-the-badge&logo=claude&logoColor=white" />
 </p>
-
-<h2 align="center"> <em> Statistics </em> </h2>
-<div align="center"> 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PatrykMolenda&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=false" width="100%"/>
-</div>
